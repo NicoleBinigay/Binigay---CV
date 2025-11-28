@@ -1,0 +1,66 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* CV container */
+.cv-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+/* Header Flex Layout */
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header-text h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.header-text p {
+    font-size: 1em;
+    color: #555;
+}
+
+/* Profile Image */
+.header-image img {
+    width: 120px; /* Adjust the size as needed */
+    height: 120px;
+    border-radius: 50%; /* Makes it circular */
+    object-fit: cover;
+}
+
+/* Section Styles */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 1.5em;
+    color: #222;
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.section p, .section ul {
+    font-size: 1em;
+    color: #333;
+}
+
+.section ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
